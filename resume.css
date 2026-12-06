@@ -1,0 +1,90 @@
+/* Shared print stylesheet for the three tailored résumé versions.
+   Single-column, standard headings, plain text links — parser-friendly. */
+
+@page { size: A4; margin: 12mm 14mm; }
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8.9pt;
+    line-height: 1.3;
+    color: #16181d;
+}
+
+a { color: #0f5f6e; text-decoration: none; }
+
+header {
+    border-bottom: 2px solid #0f766e;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 19pt;
+    letter-spacing: 1.2px;
+    margin: 0 0 2px 0;
+    font-weight: 800;
+}
+
+.role {
+    font-size: 9.8pt;
+    color: #0f766e;
+    font-weight: bold;
+    margin: 0 0 4px 0;
+}
+
+.contact {
+    font-size: 8.3pt;
+    color: #333;
+    margin: 0;
+}
+
+.contact span { white-space: nowrap; }
+.sep { color: #aaa; }
+
+h2 {
+    font-size: 9.3pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #0f766e;
+    border-bottom: 1px solid #ccd5d7;
+    margin: 9px 0 4px 0;
+    padding-bottom: 2px;
+    font-weight: 800;
+}
+
+p { margin: 0 0 3px 0; }
+
+.item { margin-bottom: 5px; page-break-inside: avoid; }
+
+.item-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: baseline;
+}
+
+.title { font-weight: bold; font-size: 9.1pt; }
+.meta { font-size: 8.1pt; color: #555; white-space: nowrap; }
+
+ul { margin: 2px 0 3px 0; padding-left: 14px; }
+li { margin-bottom: 1.5px; }
+
+.proj { margin-bottom: 4px; page-break-inside: avoid; }
+.proj-title { font-weight: bold; font-size: 8.9pt; }
+.proj p { font-size: 8.4pt; margin: 1px 0 0 0; }
+
+.links { font-size: 8.3pt; }
+
+@media screen {
+    body {
+        max-width: 182mm;
+        margin: 12mm auto;
+        background: #fff;
+        box-shadow: 0 2px 18px rgba(0,0,0,.12);
+        padding: 12mm 14mm;
+    }
+}
