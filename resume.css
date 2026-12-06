@@ -51,14 +51,14 @@ h2 {
     letter-spacing: 1px;
     color: #0f766e;
     border-bottom: 1px solid #ccd5d7;
-    margin: 9px 0 4px 0;
+    margin: 7px 0 4px 0;
     padding-bottom: 2px;
     font-weight: 800;
 }
 
 p { margin: 0 0 3px 0; }
 
-.item { margin-bottom: 5px; page-break-inside: avoid; }
+.item { margin-bottom: 4px; page-break-inside: avoid; }
 
 .item-head {
     display: flex;

@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Jesal Nilesh Pande — Robotics &amp; Embedded Systems Résumé</title>
+<title>Jesal Nilesh Pande — General Résumé</title>
 <link rel="stylesheet" href="resume.css">
 </head>
 <body>
 
 <header>
   <h1>JESAL NILESH PANDE</h1>
-  <p class="role">Robotics &amp; Embedded Systems | Python | Rust | PPO/RL | LeRobot</p>
+  <p class="role">Engineering Builder | Robotics | Quant Systems | Full-stack Web</p>
   <p class="contact">
     <span>Ahmedabad, India</span><span class="sep"> | </span>
     <span>pandejesal@gmail.com</span><span class="sep"> | </span>
@@ -23,7 +23,7 @@
 </header>
 
 <h2>Summary</h2>
-<p>Mechatronics and robotics builder on a self-directed engineering programme before Fall 2027 university entry. Built a simulated indoor search-and-rescue drone stack with PPO and ONNX/TensorRT export, a leader–follower robotic arm with LeRobot imitation learning, and a fail-closed quant research pipeline. Co-founded Erowan, delivering web and mobile work for local businesses. Canadian citizen; available for internships during the 2026–27 gap year.</p>
+<p>Engineering builder on a self-directed programme before Fall 2027 university entry. Work spans simulated indoor SAR drone navigation with PPO and edge deployment, a leader–follower robotic arm with imitation learning, a fail-closed quant research pipeline, and client web and mobile delivery through Erowan, a remote studio I co-founded. Canadian citizen; available for internships during the 2026–27 gap year.</p>
 
 <h2>Education</h2>
 <div class="item">
@@ -41,7 +41,7 @@
   <ul>
     <li>Co-founded a remote studio delivering websites and mobile apps for local businesses in salons, restaurants, healthcare and real estate.</li>
     <li>Built Next.js 14 + TypeScript storefronts on Vercel and automated CRM research with persistent per-row state.</li>
-    <li>Handled design, build, deployment and client handover; client work included the Cosmos Healing Center website.</li>
+    <li>Client work included the Cosmos Healing Center website and the Burgonomics restaurant platform: customer app, partner POS / ops console and Firebase backend (team project). Handled design through deployment and handover.</li>
   </ul>
 </div>
 <div class="item">
@@ -54,28 +54,36 @@
 
 <h2>Technical Skills</h2>
 <p><b>Languages:</b> Python 3.12, TypeScript / JavaScript, Rust, SQL, HTML/CSS</p>
-<p><b>ML &amp; Robotics:</b> PyTorch, Hugging Face LeRobot, PPO / RL, imitation learning, ONNX, TensorRT</p>
+<p><b>ML &amp; Robotics:</b> PyTorch, Hugging Face LeRobot, PPO / RL, imitation learning, ONNX, TensorRT, FinBERT</p>
 <p><b>Hardware:</b> SOLIDWORKS, 3D printing (PETG), ST3215 serial-bus servos, teleoperation</p>
-<p><b>Web &amp; Cloud:</b> Next.js 14/15, React 18, Node.js, Firebase / Firestore, Vercel, Docker, GitHub Actions</p>
+<p><b>Web &amp; Cloud:</b> Next.js 14/15, React 18, Node.js, Firebase / Firestore, Cloud Functions v2, Vercel, Docker, GitHub Actions</p>
 <p><b>Data:</b> DuckDB, SQLite (WAL + FTS5), REST APIs, HMAC signing</p>
-<p><b>Practices:</b> TDD, reproducible research, secret-redacting logs, fail-closed operations</p>
+<p><b>Practices:</b> TDD, reproducible research, walk-forward validation, secret-redacting logs, fail-closed operations</p>
 
 <h2>Selected Projects</h2>
 <div class="proj">
   <p class="proj-title">DroneNav-SAR — <a href="https://github.com/pandejesal/drone-nav-sar">github.com/pandejesal/drone-nav-sar</a></p>
-  <p>Simulated 3D indoor search-and-rescue navigation: phone photos to 3D mesh, PPO with curriculum learning, language-command mapping, ONNX export prepared for TensorRT on Jetson and INT8 on RPi CM4. SAR-only actions: navigate, hover, aid drop, return home. Simulated research only; no flight testing.</p>
+  <p>Simulated 3D indoor SAR navigation: phone photos to 3D mesh, PPO with curriculum, language commands, ONNX export prepared for Jetson / TensorRT and RPi CM4. Simulated research only; no flight testing.</p>
 </div>
 <div class="proj">
   <p class="proj-title">Leader–Follower Robotic Arm</p>
-  <p>Multi-axis teleoperation with high-frequency serial polling of joint angles; Hugging Face LeRobot and PyTorch imitation policies for pick and place tasks. ST3215 serial-bus servos on a 3D-printed PETG chassis.</p>
+  <p>Multi-axis teleoperation with serial joint-angle polling; LeRobot and PyTorch imitation policies for pick and place tasks. ST3215 servos, 3D-printed PETG chassis.</p>
 </div>
 <div class="proj">
   <p class="proj-title">WSB Alpha System — <a href="https://github.com/pandejesal/WSB-Alpha-System">github.com/pandejesal/WSB-Alpha-System</a></p>
-  <p>Fail-closed quant research pipeline: retail sentiment to statistically gated strategies to paper execution on GitHub Actions. Lookahead-free T+1, 4-tier OHLCV chain with DuckDB cache and FRED regimes; permutation, walk-forward and deflated-Sharpe gates. Evaluated on ~1,200 WallStreetBets posts; research only.</p>
+  <p>Fail-closed quant pipeline on ~1,200 WallStreetBets posts: lookahead-free T+1, 4-tier OHLCV chain, DuckDB cache and FRED regimes; permutation, walk-forward and deflated-Sharpe gates. Paper trading only.</p>
 </div>
 <div class="proj">
   <p class="proj-title">Resonance — <a href="https://github.com/pandejesal/resonance">github.com/pandejesal/resonance</a></p>
-  <p>Self-hosted music server for large libraries: Rust / Actix-web backend, SQLite WAL + FTS5 search, Subsonic API, gapless playback, 10-band EQ and an offline PWA client.</p>
+  <p>Self-hosted music server: Rust / Actix-web, SQLite WAL + FTS5, Subsonic API, React 18 PWA, gapless playback and offline support.</p>
+</div>
+<div class="proj">
+  <p class="proj-title">SafeSponsor-AI — <a href="https://github.com/pandejesal/SafeSponsor-AI">github.com/pandejesal/SafeSponsor-AI</a></p>
+  <p>Brand-safety dossier generator: web research, YouTube transcripts and a 50-comment toxicity audit feed a scored risk report. Next.js 15, Gemini with Groq fallback, Firebase Auth.</p>
+</div>
+<div class="proj">
+  <p class="proj-title">Engineering Interview Simulator — <a href="https://github.com/pandejesal/University-Eng-Interview-Simulator">github.com/pandejesal/University-Eng-Interview-Simulator</a></p>
+  <p>Client-side Kira / UBC practice tool with 143 timed questions, speech-to-text and WPM analytics. No backend; recordings stay on the device.</p>
 </div>
 
 <h2>Certifications</h2>
