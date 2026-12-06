@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jesal Nilesh Pande — Master Resume</title>
+<style>
+  @page { size: A4; margin: 13mm 14mm 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.2pt;
+    line-height: 1.32;
+    color: #16181d;
+    margin: 0;
+  }
+  a { color: #0f5f6e; text-decoration: none; }
+  header { border-bottom: 2px solid #0f766e; padding-bottom: 7px; margin-bottom: 9px; }
+  h1 { font-size: 20pt; letter-spacing: 1.6px; margin: 0 0 2px 0; font-weight: 800; }
+  .role { font-size: 10pt; color: #0f766e; font-weight: bold; margin: 0 0 5px 0; }
+  .contact { font-size: 8.6pt; color: #333; margin: 0; }
+  .contact span { white-space: nowrap; }
+  .sep { color: #999; margin: 0 5px; }
+  h2 {
+    font-size: 9.6pt; text-transform: uppercase; letter-spacing: 1.1px;
+    color: #0f766e; border-bottom: 1px solid #c9d4d6;
+    margin: 11px 0 5px 0; padding-bottom: 2px; font-weight: 800;
+  }
+  p { margin: 0 0 4px 0; }
+  .summary { margin-bottom: 2px; }
+  .item { margin-bottom: 6px; page-break-inside: avoid; }
+  .item-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .title { font-weight: bold; font-size: 9.4pt; }
+  .meta { font-size: 8.4pt; color: #555; white-space: nowrap; }
+  .sub { font-style: italic; color: #444; font-size: 8.7pt; margin: 0 0 2px 0; }
+  ul { margin: 2px 0 3px 0; padding-left: 15px; }
+  li { margin-bottom: 1.5px; }
+  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 18px; }
+  .skills div { page-break-inside: avoid; }
+  .skills b { color: #222; }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+  .proj { page-break-inside: avoid; }
+  .proj .title { font-size: 9pt; }
+  .proj p { font-size: 8.5pt; margin: 0 0 3px 0; }
+  .certs { columns: 2; column-gap: 22px; margin: 0; padding-left: 15px; }
+  .certs li { margin-bottom: 1.5px; }
+  .foot { margin-top: 8px; border-top: 1px solid #ddd; padding-top: 4px; font-size: 8pt; color: #666; }
+  .page-break { break-before: page; page-break-before: always; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>JESAL NILESH PANDE</h1>
+  <p class="role">Mechanical / Mechatronics Engineering · Quant Systems · Robotics · Founder, Erowan</p>
+  <p class="contact">
+    <span>Ahmedabad, Gujarat, India</span><span class="sep">|</span>
+    <span>pandejesal@gmail.com</span><span class="sep">|</span>
+    <span>+91 9106515036</span><span class="sep">|</span>
+    <span>github.com/pandejesal</span><span class="sep">|</span>
+    <span>linkedin.com/in/jesal-pande</span><span class="sep">|</span>
+    <span>pandejesal.github.io/Portfolio</span>
+  </p>
+</header>
+
+<h2>Profile</h2>
+<p class="summary">Engineering applicant (Fall 2027) using a structured gap year to ship production software and robotics research. Built a statistically-gated quantitative research system (WSB Alpha), a bit-perfect self-hosted audio server in Rust (Resonance), a brand-safety AI product (SafeSponsor-AI) and a 3D search-and-rescue drone navigation pipeline (PPO + imitation learning). Co-founded Erowan, delivering client websites and mobile apps. Seeking internships and research roles in quantitative finance, AI/ML systems or robotics engineering.</p>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="item-head"><span class="title">CBSE Class XII — Sheth CN English Medium School</span><span class="meta">2026 · 85.6% overall · 86.7% PCM</span></div>
+  <p class="sub">English 80 · Mathematics 85 · Physics 88 · Chemistry 87 · Computer Science 88</p>
+  <p>English Core 80 meets UBC Way 6 (≥75); UBC English requirement waived. Canadian citizen studying in India.</p>
+</div>
+<div class="item">
+  <div class="item-head"><span class="title">CBSE Class X</span><span class="meta">89.8% overall</span></div>
+  <p class="sub">English 89 · Gujarati 86 · Mathematics 91 · Science 93 · Social Science 90</p>
+</div>
+<div class="item">
+  <div class="item-head"><span class="title">Gap year 2026–27 · Self-directed engineering programme</span><span class="meta">Fall 2027 applicant</span></div>
+  <p>Applications: UofT Mechanical (dream #1), Waterloo Mechanical WWH + TRON alternate, UBC Engineering, TMU Mechanical, McMaster, Carleton, York. OUAC 105D ref 2027-140376; DET complete.</p>
+</div>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="item-head"><span class="title">Erowan (formerly GlassDoors Studio) — Co-Founder &amp; Lead Developer</span><span class="meta">Ahmedabad / remote · 2026 – Present</span></div>
+  <ul>
+    <li>Founded a 2–5 person studio delivering websites, mobile apps and UI/UX for small and local businesses, with 48-hour delivery and fully remote client workflows.</li>
+    <li>Built Next.js 14 + TypeScript + Tailwind storefronts on Vercel with per-niche routes and concept demos; automated CRM research (bulk checks, per-row research, persistent state).</li>
+    <li>Worked the full stack: custom visual interfaces, cross-platform mobile frameworks, deployment and client handover.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="item-head"><span class="title">Independent Researcher &amp; Open-source Builder</span><span class="meta">2026 – Present</span></div>
+  <ul>
+    <li>Authored 20 public repositories across Python, TypeScript and Rust; WSB Alpha (~130 modules, 15 strategy specs, 14 GitHub Actions pipelines) is the flagship project.</li>
+    <li>Designed fail-closed research pipelines: no silent mocks, no look-ahead, statistical promotion on out-of-sample evidence only.</li>
+  </ul>
+</div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <div><b>Languages:</b> Python 3.12, TypeScript / JavaScript, Rust, SQL, HTML/CSS</div>
+  <div><b>ML / Quant:</b> FinBERT, PyTorch, Hugging Face LeRobot, PPO &amp; RL, backtesting, walk-forward, deflated Sharpe</div>
+  <div><b>Web / Cloud:</b> Next.js 14/15, React 18, Node.js, Firebase / Firestore, GitHub Actions &amp; Pages, Vercel, Docker</div>
+  <div><b>Hardware:</b> SOLIDWORKS, 3D printing (PETG), ST3215 serial-bus servos, teleoperation, ONNX / TensorRT edge deployment</div>
+  <div><b>Data:</b> DuckDB, SQLite (WAL + FTS5), REST APIs, HMAC signing, Alpaca / Tiingo / Binance</div>
+  <div><b>Practices:</b> TDD, reproducible research, secret-redacting logs, accessibility-aware UI, fail-closed operations</div>
+</div>
+
+<h2>Selected Projects</h2>
+<div class="projects">
+  <div class="proj">
+    <p class="title">WSB Alpha System — <a href="https://github.com/pandejesal/WSB-Alpha-System">github.com/pandejesal/WSB-Alpha-System</a></p>
+    <p>Agentic quant research pipeline: Retail sentiment → statistically-hardened strategies → paper execution on GitHub free tier. 4-tier OHLCV chain, ticker-collision resolver, Oxford growth normalisation, lookahead-free T+1, permutation / walk-forward / deflated-Sharpe gates. ~1,200 due-diligence posts backtested with ~15.2% excess return vs SPY (research result, not investment advice).</p>
+  </div>
+  <div class="proj">
+    <p class="title">DroneNav-SAR — <a href="https://github.com/pandejesal/drone-nav-sar">github.com/pandejesal/drone-nav-sar</a></p>
+    <p>3D indoor search-and-rescue drone navigation: phone photos → 3D mesh → simulator → PPO with curriculum → language commands → edge deployment (ONNX → TensorRT on Jetson / INT8 on RPi CM4). SAR-only actions: navigate / hover / drop payload / return home. CC-BY-4.0.</p>
+  </div>
+  <div class="proj">
+    <p class="title">Master–Slave Robotic Arm</p>
+    <p>Multi-axis hardware synchronisation with Python imitation learning: high-frequency serial teleoperation captures joint trajectories; Hugging Face LeRobot + PyTorch learn pick-and-place policies. ST3215 bus servos, 3D-printed PETG chassis.</p>
+  </div>
+  <div class="proj">
+    <p class="title">Resonance — <a href="https://github.com/pandejesal/resonance">github.com/pandejesal/resonance</a></p>
+    <p>Self-hosted music archival for 500k+ tracks: Rust / Actix-web backend, SQLite WAL + FTS5 search, bit-perfect Web Audio pipeline with 10-band EQ, gapless playback and crossfade; Subsonic API, PWA offline and native Android shell. Ships on Docker, Windows, macOS, Linux, Android and iOS.</p>
+  </div>
+  <div class="proj">
+    <p class="title">SafeSponsor-AI — <a href="https://github.com/pandejesal/SafeSponsor-AI">github.com/pandejesal/SafeSponsor-AI</a></p>
+    <p>Brand-safety dossier generator: grounded web research, YouTube transcript parsing, 50-comment toxicity audit, competitor-conflict checks and a 0–100 safety score with contract safeguards. Next.js 15, Gemini with Groq fallback, Firebase Auth.</p>
+  </div>
+  <div class="proj">
+    <p class="title">Binance Futures Trading Bot — <a href="https://github.com/pandejesal/Binance-Futures-Trading-Bot">github.com/pandejesal/Binance-Futures-Trading-Bot</a></p>
+    <p>Production-grade CLI and web UI for Binance Futures USDT-M testnet: market, limit and stop-market orders with direct HMAC-SHA256 REST signing, clock-drift correction and secret-redacting logs. No wrapper dependencies.</p>
+  </div>
+  <div class="proj">
+    <p class="title">j5-harness — <a href="https://github.com/pandejesal/j5-harness">github.com/pandejesal/j5-harness</a></p>
+    <p>Multi-agent command centre: delegates coding tasks across free-tier model fleets with verification gates, routing, health probes and a terminal UI redesign spec.</p>
+  </div>
+  <div class="proj">
+    <p class="title">Burgonomics — <a href="https://github.com/pandejesal/Burgonomics">github.com/pandejesal/Burgonomics</a></p>
+    <p>QSR ordering platform: customer ordering app, partner POS / operations console, Firebase Cloud Functions v2 backend, Firestore security rules and launch runbooks. Team project, actively maintained.</p>
+  </div>
+</div>
+
+<h2>Additional Repositories</h2>
+<p>University Engineering Interview Simulator (143 timed Kira / UBC personal-profile questions, client-side speech analytics) · Admissions Timeline (interactive Fall 2027 dashboard) · Cosmos Healing Center (client website) · lockin-48 (research plan site) · crowdtape · konark-website · project-rainfall (AI FIR extraction) · LinkedIn Post CLI (OAuth posting with Gemini ghostwriter) · safesponsor-content-engine · safesponsor-outreach · Portfolio site. Full list: <a href="https://github.com/pandejesal?tab=repositories">github.com/pandejesal?tab=repositories</a>.</p>
+
+<h2>Certifications</h2>
+<ul class="certs">
+  <li>Introduction to Thermodynamics: Transferring Energy from Here to There — University of Michigan</li>
+  <li>SOLIDWORKS Foundation: Sketching and Extrusion — Dassault Systèmes</li>
+  <li>Introduction to Engineering Mechanics — Georgia Institute of Technology</li>
+  <li>Generative AI Mastermind — Outskill</li>
+  <li>Resident Robotics Program (LeRobot robotic-arm course) — My Equation</li>
+</ul>
+
+<h2>Portfolio &amp; References</h2>
+<p>Live portfolio: <a href="https://pandejesal.github.io/Portfolio/">pandejesal.github.io/Portfolio</a> · Source: <a href="https://github.com/pandejesal/Portfolio">github.com/pandejesal/Portfolio</a> · LinkedIn: <a href="https://www.linkedin.com/in/jesal-pande">linkedin.com/in/jesal-pande</a> · References available on request.</p>
+
+<p class="foot">Master resume — consolidated 2026-12-06. All project links are public repositories. Contact pandejesal@gmail.com for tailored versions.</p>
+
+</body>
+</html>
