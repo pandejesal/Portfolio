@@ -447,6 +447,22 @@ body {
     font-family: var(--font-mono);
 }
 
+.client-work-title {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--card-accent, var(--accent));
+    margin: 0.4rem 0 0.65rem;
+}
+.client-work { margin-bottom: 1.25rem !important; }
+.client-work a {
+    color: var(--card-accent, var(--accent));
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+}
+.client-work a:hover { color: var(--text); }
+
 .ping-animation {
     animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
