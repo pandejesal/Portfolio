@@ -1,116 +1,130 @@
-/* Jesal Pande portfolio — interactions.
-   Progressive enhancement only: the page is fully readable without JS. */
-(() => {
-    'use strict';
+// Map initialization
+if (window.L && document.getElementById('location-map')) {
+    const map = L.map('location-map', {
+        zoomControl: false,
+        scrollWheelZoom: false,
+        dragging: false,
+        doubleClickZoom: false,
+        touchZoom: false,
+        attributionControl: false
+    }).setView([23.0225, 72.5714], 3); // Ahmedabad
 
-    const root = document.documentElement;
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 19
+    }).addTo(map);
 
-    /* ---------- Theme toggle ---------- */
-    const THEME_KEY = 'jp-theme';
-    try {
-        const saved = localStorage.getItem(THEME_KEY);
-        if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
-    } catch (err) { /* storage may be unavailable */ }
+    const customIcon = L.divIcon({
+        className: 'custom-ping-marker',
+        html: '<div class="map-ping-container"><div class="map-ping-dot"></div><div class="map-ping-animation"></div></div>',
+        iconSize: [12, 12],
+        iconAnchor: [6, 6]
+    });
 
-    const themeToggle = document.getElementById('theme-toggle');
-    if (themeToggle) {
-        const syncLabel = () => {
-            const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-            themeToggle.setAttribute('aria-label', `Switch to ${next} theme`);
-        };
-        syncLabel();
-        themeToggle.addEventListener('click', () => {
-            const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-            root.dataset.theme = next;
-            try { localStorage.setItem(THEME_KEY, next); } catch (err) { /* ignore */ }
-            syncLabel();
+    L.marker([23.0225, 72.5714], {icon: customIcon}).addTo(map);
+}
+
+// Back to Top functionality
+document.addEventListener("DOMContentLoaded", () => {
+    const backToTopBtn = document.getElementById('back-to-top');
+    
+    if (backToTopBtn) {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        }, { passive: true });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
         });
     }
+});
 
-    /* ---------- Mobile navigation ---------- */
-    const navToggle = document.getElementById('nav-toggle');
-    const nav = document.getElementById('site-nav');
+// Theme Toggle functionality
+document.addEventListener("DOMContentLoaded", () => {
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
 
-    const setNavOpen = (open) => {
-        if (!nav || !navToggle) return;
-        nav.classList.toggle('open', open);
-        navToggle.setAttribute('aria-expanded', String(open));
+    const moonIcon = '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>';
+    const sunIcon = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
+
+    const syncIcon = () => {
+        const isMidnight = document.documentElement.getAttribute('data-theme') === 'midnight-blue';
+        if (themeIcon) themeIcon.innerHTML = isMidnight ? sunIcon : moonIcon;
+        if (themeToggleBtn) {
+            themeToggleBtn.setAttribute('aria-label', isMidnight ? 'Switch to black theme' : 'Switch to midnight blue theme');
+        }
     };
 
-    if (navToggle && nav) {
-        navToggle.addEventListener('click', () => setNavOpen(!nav.classList.contains('open')));
-        nav.addEventListener('click', (event) => {
-            if (event.target.closest('a')) setNavOpen(false);
+    // Restore saved theme
+    let currentTheme = 'dark-black';
+    try {
+        currentTheme = localStorage.getItem('theme') || 'dark-black';
+    } catch (err) { /* storage may be unavailable */ }
+    if (currentTheme === 'midnight-blue') {
+        document.documentElement.setAttribute('data-theme', 'midnight-blue');
+    }
+    syncIcon();
+
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+            const isMidnight = document.documentElement.getAttribute('data-theme') === 'midnight-blue';
+            if (isMidnight) {
+                document.documentElement.removeAttribute('data-theme');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'midnight-blue');
+            }
+            try {
+                localStorage.setItem('theme', isMidnight ? 'dark-black' : 'midnight-blue');
+            } catch (err) { /* storage may be unavailable */ }
+            syncIcon();
         });
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'Escape') setNavOpen(false);
-        });
     }
+});
 
-    /* ---------- Active section in the nav ---------- */
-    const navLinks = Array.from(document.querySelectorAll('#site-nav a[href^="#"]'));
-    const sections = navLinks
-        .map((link) => document.querySelector(link.getAttribute('href')))
-        .filter(Boolean);
+// Copy email to clipboard (with a fallback for non-secure contexts)
+document.addEventListener("DOMContentLoaded", () => {
+    const copyBtn = document.getElementById('copy-email');
+    const feedback = document.getElementById('copy-feedback');
+    const email = document.getElementById('email-text');
 
-    if ('IntersectionObserver' in window && sections.length) {
-        const spy = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
-                navLinks.forEach((link) => link.removeAttribute('aria-current'));
-                const active = navLinks.find(
-                    (link) => link.getAttribute('href') === '#' + entry.target.id
-                );
-                if (active) active.setAttribute('aria-current', 'true');
-            });
-        }, { rootMargin: '-45% 0px -50% 0px' });
-        sections.forEach((section) => spy.observe(section));
-    }
+    if (!copyBtn || !email) return;
 
-    /* ---------- Reveal on scroll ---------- */
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const revealTargets = document.querySelectorAll(
-        '.section-head, .project-card, .skill-card, .timeline-item, .edu-item, .contact-card'
-    );
+    const showFeedback = (message) => {
+        if (!feedback) return;
+        feedback.textContent = message;
+        window.clearTimeout(showFeedback.timer);
+        showFeedback.timer = window.setTimeout(() => { feedback.textContent = ''; }, 1800);
+    };
 
-    if (!prefersReducedMotion && 'IntersectionObserver' in window && revealTargets.length) {
-        revealTargets.forEach((el) => el.classList.add('will-reveal'));
-        const revealer = new IntersectionObserver((entries, observer) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
-                entry.target.classList.add('revealed');
-                observer.unobserve(entry.target);
-            });
-        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-        revealTargets.forEach((el) => revealer.observe(el));
-    }
+    const fallbackCopy = (text) => {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+        document.body.removeChild(area);
+        return ok;
+    };
 
-    /* ---------- Footer year ---------- */
-    const year = document.getElementById('year');
-    if (year) year.textContent = String(new Date().getFullYear());
-
-    /* ---------- Live GitHub stats (optional) ---------- */
-    const starBadges = Array.from(document.querySelectorAll('[data-repo]'));
-    fetch('https://api.github.com/users/pandejesal/repos?per_page=100')
-        .then((res) => (res.ok ? res.json() : Promise.reject(new Error('GitHub API ' + res.status))))
-        .then((repos) => {
-            if (!Array.isArray(repos)) return;
-            const byName = new Map(repos.map((repo) => [repo.name.toLowerCase(), repo]));
-            const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
-
-            document.querySelectorAll('[data-stat="repos"]').forEach((el) => {
-                el.textContent = String(repos.length);
-            });
-            document.querySelectorAll('[data-stat="stars"]').forEach((el) => {
-                el.textContent = String(totalStars);
-            });
-
-            starBadges.forEach((badge) => {
-                const repo = byName.get(badge.dataset.repo.toLowerCase());
-                if (!repo) return;
-                badge.textContent = '\u2605 ' + repo.stargazers_count;
-                badge.hidden = false;
-            });
-        })
-        .catch(() => { /* keep the static fallbacks */ });
-})();
+    copyBtn.addEventListener('click', async () => {
+        const text = email.textContent.trim();
+        let ok = false;
+        if (navigator.clipboard && window.isSecureContext) {
+            try {
+                await navigator.clipboard.writeText(text);
+                ok = true;
+            } catch (err) { ok = false; }
+        }
+        if (!ok) ok = fallbackCopy(text);
+        showFeedback(ok ? 'Copied!' : 'Select and copy manually');
+    });
+});
