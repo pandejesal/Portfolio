@@ -7,9 +7,9 @@ if (window.L && document.getElementById('location-map')) {
         doubleClickZoom: false,
         touchZoom: false,
         attributionControl: false
-    }).setView([23.0225, 72.5714], 3); // Ahmedabad
+    }).setView([23.0225, 72.5714], 10); // Ahmedabad, city level
 
-    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
         maxZoom: 19
     }).addTo(map);
 
