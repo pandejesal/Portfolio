@@ -1,218 +1,469 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jesal Pande | Portfolio</title>
+    <title>Jesal Pande | Mechanical Engineer, Quant Systems &amp; Robotics</title>
+    <meta name="description" content="Jesal Pande — 18-year-old Mechanical/Mechatronics engineering applicant, quant systems and robotics builder, founder of Erowan. WSB Alpha, DroneNav-SAR, Resonance, j5-harness and more. Resume available.">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="canonical" href="https://pandejesal.github.io/Portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jesal Pande | Portfolio">
+    <meta property="og:description" content="Mechanical engineer in the making — quant systems, SAR drone autonomy, imitation-learning robotics, self-hosted audio and studio work.">
+    <meta property="og:url" content="https://pandejesal.github.io/Portfolio/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jesal Pande | Portfolio">
+    <meta name="twitter:description" content="Quant systems, robotics hardware, self-hosted audio and Erowan studio work.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d12'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='bold' fill='%2322d3ee' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <meta name="description" content="Jesal Pande - Portfolio">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jesal Nilesh Pande",
+        "jobTitle": "Mechanical/Mechatronics Engineering Applicant · Founder of Erowan",
+        "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "addressCountry": "IN" },
+        "email": "mailto:pandejesal@gmail.com",
+        "url": "https://pandejesal.github.io/Portfolio/",
+        "sameAs": [
+            "https://github.com/pandejesal",
+            "https://www.linkedin.com/in/jesal-pande-312641362/",
+            "https://erowan.vercel.app",
+            "https://pandejesal.github.io/WSB-Alpha-System/"
+        ]
+    }
+    </script>
 </head>
 <body>
-    <div class="layout-container">
-        <!-- Sidebar / Navigation -->
-        <aside class="sidebar">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-                <a href="#" class="logo">Jesal Pande</a>
-                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
-                    <svg id="theme-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Jesal Pande, back to top">
+                <span class="brand-mark" aria-hidden="true">JP</span>
+                <span class="brand-text">Jesal Pande</span>
+            </a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Primary">
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-resume" href="Jesal_Pande_Resume.pdf" download>R&eacute;sum&eacute; &darr;</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+                    <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+                <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-controls="site-nav" aria-expanded="false">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
                 </button>
             </div>
-            <p class="bio-text">18-year-old aspiring Mechanical Engineer and entrepreneur based in Ahmedabad, India. Currently on a gap year building projects (WSB Alpha System, DroneNav-SAR, j5-harness), running GlassDoors Studio, and seeking internships before heading to Canada.</p>
-            
-            <div class="sidebar-widget">
-                <h4 class="widget-title">Core Skills</h4>
-                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">SOLIDWORKS</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Hardware Design</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Python</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Machine Learning</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">TypeScript</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">React</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Next.js</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Rust</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Firebase</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Node.js</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">PPO/RL</span>
-                    <span style="font-size: 0.75rem; font-family: var(--font-mono); background: var(--surface0); color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px; border: 1px solid var(--border-color); letter-spacing: 0.02em;">Gemini AI</span>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="container hero-inner">
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open for internships &amp; research</p>
+                <h1>Jesal <span class="accent-text">Pande</span></h1>
+                <p class="hero-role">Mechanical / Mechatronics Engineering &middot; Quant Systems &middot; Robotics &middot; Founder of Erowan</p>
+                <p class="hero-bio">I build systems where software meets the physical world &mdash; statistically-gated quant research, search-and-rescue drone autonomy, imitation-learning robotics and bit-perfect self-hosted audio. On a gap year in Ahmedabad, shipping projects and client work before heading to Canada for engineering.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View projects</a>
+                    <a class="btn btn-outline" href="Jesal_Pande_Resume.pdf" download>Download r&eacute;sum&eacute;</a>
+                    <a class="btn btn-ghost" href="https://github.com/pandejesal" target="_blank" rel="noopener">GitHub &#8599;</a>
+                </div>
+                <dl class="hero-stats">
+                    <div class="stat"><dt>Public repos</dt><dd data-stat="repos">20</dd></div>
+                    <div class="stat"><dt>GitHub stars</dt><dd data-stat="stars">10+</dd></div>
+                    <div class="stat"><dt>Certifications</dt><dd>5</dd></div>
+                    <div class="stat"><dt>Next chapter</dt><dd>Fall 2027</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <header class="section-head">
+                    <p class="section-kicker">01 &middot; Selected work</p>
+                    <h2>Projects</h2>
+                    <p class="section-sub">Systems I built end to end &mdash; research pipelines, autonomous robots, production apps and developer tools. Star counts load live from GitHub.</p>
+                </header>
+
+                <div class="projects-grid">
+                    <!-- Featured: WSB Alpha -->
+                    <article class="project-card project-card--featured">
+                        <div class="project-top">
+                            <span class="project-index">01</span>
+                            <span class="project-stars" data-repo="WSB-Alpha-System" hidden></span>
+                        </div>
+                        <p class="project-tag">Quant &amp; NLP &middot; Featured</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/WSB-Alpha-System" target="_blank" rel="noopener">WSB Alpha System &#8599;</a></h3>
+                        <p class="project-desc">Autonomous, agentic quant research: retail sentiment &rarr; statistically-hardened strategies &rarr; paper execution, running entirely on GitHub&rsquo;s free tier (Actions + Pages).</p>
+                        <ul class="project-points">
+                            <li><strong>Lookahead-free T+1:</strong> decisions on T&minus;1 close, fills at T open &mdash; asserted in tests.</li>
+                            <li><strong>Statistical gates:</strong> permutation, walk-forward and deflated-Sharpe; strategies promote on out-of-sample evidence only.</li>
+                            <li><strong>Fail-closed ops:</strong> missing credentials, stale data or API failure halts orders &mdash; never silent mocks. <code>LIVE_TRADING_ENABLED=False</code>.</li>
+                            <li><strong>4-tier OHLCV chain:</strong> Alpaca &rarr; Tiingo &rarr; Binance Public &rarr; yfinance with a DuckDB cache and FRED macro regimes.</li>
+                        </ul>
+                        <ul class="metric-row" aria-label="WSB Alpha metrics">
+                            <li><strong>~130</strong> modules</li>
+                            <li><strong>15</strong> strategy specs</li>
+                            <li><strong>14</strong> pipelines</li>
+                            <li><strong>~15.2%</strong> excess vs SPY*</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="WSB Alpha technology">
+                            <li>Python 3.12</li><li>FinBERT</li><li>DuckDB</li><li>GitHub Actions</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="project-link" href="https://pandejesal.github.io/WSB-Alpha-System/" target="_blank" rel="noopener">Live dashboard &#8599;</a>
+                            <a class="project-link project-link--muted" href="https://github.com/pandejesal/WSB-Alpha-System" target="_blank" rel="noopener">Repository &#8599;</a>
+                        </div>
+                        <p class="fine-print">*Backtested research result on ~1,200 due-diligence posts &mdash; not investment advice.</p>
+                    </article>
+
+                    <!-- DroneNav-SAR -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">02</span>
+                            <span class="project-stars" data-repo="drone-nav-sar" hidden></span>
+                        </div>
+                        <p class="project-tag">Robotics &middot; RL &middot; Edge</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/drone-nav-sar" target="_blank" rel="noopener">DroneNav-SAR &#8599;</a></h3>
+                        <p class="project-desc">3D indoor search-and-rescue drone navigation: phone photos &rarr; 3D mesh &rarr; simulator &rarr; PPO policy &rarr; language commands &rarr; edge deployment.</p>
+                        <ul class="project-points">
+                            <li><strong>SAR-only:</strong> navigate / hover / drop aid payload / return home &mdash; no weapons or surveillance.</li>
+                            <li><strong>Pipeline:</strong> COLMAP / Gaussian Splatting &rarr; Isaac / AirSim / Gazebo &rarr; PPO with curriculum.</li>
+                            <li><strong>Edge:</strong> ONNX &rarr; TensorRT (Jetson) and ORT INT8 (RPi CM4).</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="DroneNav technology">
+                            <li>Python 3.11+</li><li>PyTorch / PPO</li><li>3D reconstruction</li><li>CC-BY-4.0</li>
+                        </ul>
+                    </article>
+
+                    <!-- Robotic Arm -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">03</span>
+                        </div>
+                        <p class="project-tag">Hardware &middot; Imitation learning</p>
+                        <h3 class="project-title">Master&ndash;Slave Robotic Arm</h3>
+                        <p class="project-desc">Multi-axis teleoperation hardware paired with Python imitation learning for pick-and-place trajectory replication.</p>
+                        <ul class="project-points">
+                            <li><strong>Teleoperation:</strong> high-frequency serial polling captures human joint-angle trajectories.</li>
+                            <li><strong>Policy:</strong> Hugging Face LeRobot + PyTorch imitation networks.</li>
+                            <li><strong>Hardware:</strong> ST3215 serial-bus servos on a 3D-printed PETG chassis.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="Robotic arm technology">
+                            <li>Python</li><li>LeRobot</li><li>PyTorch</li><li>SOLIDWORKS</li>
+                        </ul>
+                    </article>
+
+                    <!-- Resonance -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">04</span>
+                            <span class="project-stars" data-repo="resonance" hidden></span>
+                        </div>
+                        <p class="project-tag">Audio &middot; Rust + React</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/resonance" target="_blank" rel="noopener">Resonance &#8599;</a></h3>
+                        <p class="project-desc">Self-hosted music archival for 500k+ tracks with bit-perfect playback, gapless + crossfade, 10-band EQ and instant FTS5 search.</p>
+                        <ul class="project-points">
+                            <li><strong>Backend:</strong> Rust / Actix-web with SQLite WAL + FTS5.</li>
+                            <li><strong>Ecosystem:</strong> Subsonic/OpenSubsonic API, PWA offline, native Android shell via JNI.</li>
+                            <li><strong>Ships everywhere:</strong> Docker, Windows, macOS, Linux, Android and iOS.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="Resonance technology">
+                            <li>Rust</li><li>React 18</li><li>SQLite</li><li>Subsonic API</li>
+                        </ul>
+                    </article>
+
+                    <!-- j5-harness -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">05</span>
+                            <span class="project-stars" data-repo="j5-harness" hidden></span>
+                        </div>
+                        <p class="project-tag">Multi-agent &middot; Developer tooling</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/j5-harness" target="_blank" rel="noopener">j5-harness &#8599;</a></h3>
+                        <p class="project-desc">Multi-agent command centre: delegate coding tasks across free-tier model fleets with verification gates.</p>
+                        <ul class="project-points">
+                            <li>Routing, health probes and fallback chains across model providers.</li>
+                            <li>Verification-first workflow with a terminal UI redesign spec.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="j5-harness technology">
+                            <li>Python</li><li>Multi-agent</li><li>TUI</li>
+                        </ul>
+                    </article>
+
+                    <!-- Burgonomics -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">06</span>
+                            <span class="project-stars" data-repo="Burgonomics" hidden></span>
+                        </div>
+                        <p class="project-tag">Product &middot; Firebase</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/Burgonomics" target="_blank" rel="noopener">Burgonomics &#8599;</a></h3>
+                        <p class="project-desc">Quick-service restaurant platform with a customer ordering app, partner POS &amp; operations console, and a Firebase backend.</p>
+                        <ul class="project-points">
+                            <li>Cloud Functions v2 backend with Firestore security rules and launch runbooks.</li>
+                            <li>Actively maintained team project &mdash; customer and partner surfaces share one monorepo.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="Burgonomics technology">
+                            <li>TypeScript</li><li>React</li><li>Firebase</li><li>Firestore rules</li>
+                        </ul>
+                    </article>
+
+                    <!-- SafeSponsor -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">07</span>
+                            <span class="project-stars" data-repo="SafeSponsor-AI" hidden></span>
+                        </div>
+                        <p class="project-tag">AI product &middot; Next.js</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/SafeSponsor-AI" target="_blank" rel="noopener">SafeSponsor-AI &#8599;</a></h3>
+                        <p class="project-desc">Brand-safety dossier generator: a creator handle or video URL becomes an executive risk report.</p>
+                        <ul class="project-points">
+                            <li>Grounded web research, YouTube transcript parsing and a 50-comment toxicity audit.</li>
+                            <li>0&ndash;100 brand-safety score with competitor-conflict checks and contract safeguards.</li>
+                            <li>Gemini with Groq fallback; Firebase Auth and payments.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="SafeSponsor technology">
+                            <li>Next.js 15</li><li>Gemini + Groq</li><li>Firebase</li>
+                        </ul>
+                    </article>
+
+                    <!-- Interview Simulator -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">08</span>
+                            <span class="project-stars" data-repo="University-Eng-Interview-Simulator" hidden></span>
+                        </div>
+                        <p class="project-tag">Admissions prep &middot; 100% client-side</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/University-Eng-Interview-Simulator" target="_blank" rel="noopener">Engineering Interview Simulator &#8599;</a></h3>
+                        <p class="project-desc">Browser-based Kira Talent &amp; UBC Personal Profile simulator for Waterloo, UofT and UBC applicants.</p>
+                        <ul class="project-points">
+                            <li>143 timed practice questions with a Kira-accurate prep/recording flow.</li>
+                            <li>Live speech-to-text, filler-word and WPM analytics, AI coaching prompts.</li>
+                            <li>No server &mdash; recordings never leave the machine.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="Interview simulator technology">
+                            <li>TypeScript</li><li>Web APIs</li><li>No backend</li>
+                        </ul>
+                    </article>
+
+                    <!-- Binance -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">09</span>
+                            <span class="project-stars" data-repo="Binance-Futures-Trading-Bot" hidden></span>
+                        </div>
+                        <p class="project-tag">Derivatives &middot; REST client</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/Binance-Futures-Trading-Bot" target="_blank" rel="noopener">Binance Futures Trading Bot &#8599;</a></h3>
+                        <p class="project-desc">Production-grade CLI and web UI for Binance Futures USDT-M testnet &mdash; market, limit and stop-market orders without wrapper dependencies.</p>
+                        <ul class="project-points">
+                            <li>Direct HMAC-SHA256 REST signing with clock-drift correction.</li>
+                            <li>Secret-redacting logs and a local React dashboard controller.</li>
+                        </ul>
+                        <ul class="tech-pills" aria-label="Binance bot technology">
+                            <li>Python</li><li>REST + HMAC</li><li>React</li>
+                        </ul>
+                    </article>
+
+                    <!-- Admissions timeline -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index">10</span>
+                            <span class="project-stars" data-repo="jesal-admissions-timeline" hidden></span>
+                        </div>
+                        <p class="project-tag">Dashboard &middot; HTML/JS</p>
+                        <h3 class="project-title"><a href="https://github.com/pandejesal/jesal-admissions-timeline" target="_blank" rel="noopener">Admissions Timeline &#8599;</a></h3>
+                        <p class="project-desc">Interactive Fall 2027 engineering admissions dashboard: deadlines, DET tracker, budget, checklist and risk analysis for UofT, Waterloo, UBC, TMU and McMaster.</p>
+                        <ul class="tech-pills" aria-label="Admissions timeline technology">
+                            <li>HTML</li><li>JavaScript</li><li>Data viz</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <p class="more-repos">
+                    More on GitHub:
+                    <a href="https://github.com/pandejesal/project-rainfall" target="_blank" rel="noopener">Project Rainfall</a> &middot;
+                    <a href="https://github.com/pandejesal/LinkedIn-Post-CLI" target="_blank" rel="noopener">LinkedIn Post CLI</a> &middot;
+                    <a href="https://github.com/pandejesal/cosmos-healing-center" target="_blank" rel="noopener">Cosmos Healing Center</a> &middot;
+                    <a href="https://github.com/pandejesal/konark-website" target="_blank" rel="noopener">Konark</a> &middot;
+                    <a href="https://github.com/pandejesal/safesponsor-content-engine" target="_blank" rel="noopener">Content Engine</a> &middot;
+                    <a href="https://github.com/pandejesal/safesponsor-outreach" target="_blank" rel="noopener">Outreach</a> &middot;
+                    <a href="https://github.com/pandejesal/erowan" target="_blank" rel="noopener">Erowan</a> &middot;
+                    <a href="https://github.com/pandejesal/lockin-48" target="_blank" rel="noopener">lockin-48</a> &middot;
+                    <a href="https://github.com/pandejesal/crowdtape" target="_blank" rel="noopener">crowdtape</a> &middot;
+                    <a href="https://github.com/pandejesal/Portfolio" target="_blank" rel="noopener">Portfolio</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section section--alt" id="skills">
+            <div class="container">
+                <header class="section-head">
+                    <p class="section-kicker">02 &middot; Toolkit</p>
+                    <h2>Skills</h2>
+                    <p class="section-sub">What I actually reach for when building &mdash; from PCB-adjacent hardware to statistical gates.</p>
+                </header>
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>Languages</h3>
+                        <ul class="chip-list">
+                            <li>Python 3.12</li><li>TypeScript / JavaScript</li><li>Rust</li><li>SQL</li><li>HTML / CSS</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>ML &amp; Quant</h3>
+                        <ul class="chip-list">
+                            <li>FinBERT</li><li>PyTorch</li><li>LeRobot</li><li>PPO / RL</li><li>Curriculum learning</li><li>Walk-forward testing</li><li>Deflated Sharpe</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Web &amp; Cloud</h3>
+                        <ul class="chip-list">
+                            <li>Next.js 14/15</li><li>React 18</li><li>Node.js</li><li>Firebase / Firestore</li><li>GitHub Actions</li><li>Vercel</li><li>Docker</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Hardware</h3>
+                        <ul class="chip-list">
+                            <li>SOLIDWORKS</li><li>3D printing (PETG)</li><li>ST3215 bus servos</li><li>Teleoperation</li><li>ONNX / TensorRT</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Data &amp; APIs</h3>
+                        <ul class="chip-list">
+                            <li>DuckDB</li><li>SQLite (WAL + FTS5)</li><li>REST / HMAC signing</li><li>Alpaca / Tiingo / Binance</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Practices</h3>
+                        <ul class="chip-list">
+                            <li>TDD</li><li>Reproducible research</li><li>Fail-closed operations</li><li>Secret-safe logging</li><li>Accessible UI</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
-        </aside>
+        </section>
 
-        <!-- Main Content -->
-        
-        <main class="main-content">
-            <header class="page-header">
-                <div class="status-badge"><span class="dot"></span> Open for Opportunities</div>
-                <h1 style="font-weight: 700; letter-spacing: -0.5px;">Experience</h1>
-            </header>
-
-            <div class="projects-grid" style="margin-bottom: 2rem;">
-                <!-- GlassDoors Studio -->
-                <div class="project-card" style="grid-column: 1 / -1;">
-                    <div class="project-header">
-                        <span class="card-tag">[Creative Studio]</span>
-                    </div>
-                    <h3 class="project-title">GlassDoors Studio — Co-Founder</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">A creative studio delivering native mobile applications, production-ready web deployments, and fluid UI/UX wireframes.</p>
-                    <p class="project-desc">We work directly at the interface of custom visual interfaces and cross-platform mobile frameworks.</p>
-                </div>
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="container">
+                <header class="section-head">
+                    <p class="section-kicker">03 &middot; Where I&rsquo;ve worked</p>
+                    <h2>Experience</h2>
+                </header>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-head">
+                            <h3>Erowan <span class="muted">(formerly GlassDoors Studio)</span></h3>
+                            <p class="timeline-meta">Co-Founder &amp; Lead Developer &middot; 2026 &ndash; Present &middot; Ahmedabad / remote</p>
+                        </div>
+                        <ul class="timeline-points">
+                            <li>Founded a small studio delivering websites, mobile apps and UI/UX for local businesses, with 48-hour delivery and fully remote client workflows.</li>
+                            <li>Built Next.js + TypeScript storefronts deployed on Vercel, plus CRM research automation (bulk checks, per-row research, persistent state).</li>
+                            <li>Worked the full stack: custom visual interfaces, cross-platform mobile frameworks, deployment and client handover.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-head">
+                            <h3>Independent researcher &amp; open-source builder</h3>
+                            <p class="timeline-meta">2026 &ndash; Present &middot; Self-directed</p>
+                        </div>
+                        <ul class="timeline-points">
+                            <li>Authored 20 public repositories across Python, TypeScript and Rust; WSB Alpha (~130 modules, 15 strategy specs, 14 pipelines) is the flagship.</li>
+                            <li>Designed fail-closed research pipelines: no silent mocks, no look-ahead, promotion on out-of-sample evidence only.</li>
+                        </ul>
+                    </li>
+                </ol>
             </div>
+        </section>
 
-            <header class="page-header">
-                <h1 style="font-weight: 700; letter-spacing: -0.5px;">Featured Projects</h1>
-            </header>
+        <!-- Education -->
+        <section class="section section--alt" id="education">
+            <div class="container">
+                <header class="section-head">
+                    <p class="section-kicker">04 &middot; Foundations</p>
+                    <h2>Education</h2>
+                    <p class="section-sub">CBSE in India, Canadian citizen, planning the next four years in Canada.</p>
+                </header>
+                <div class="edu-grid">
+                    <article class="edu-item">
+                        <div class="edu-head">
+                            <h3>CBSE Class XII</h3>
+                            <span class="edu-meta">2026 &middot; 85.6%</span>
+                        </div>
+                        <p class="edu-sub">Sheth CN English Medium School &middot; 86.7% PCM</p>
+                        <p class="edu-detail">English 80 &middot; Mathematics 85 &middot; Physics 88 &middot; Chemistry 87 &middot; Computer Science 88. English Core meets UBC&rsquo;s Way 6 requirement.</p>
+                    </article>
+                    <article class="edu-item">
+                        <div class="edu-head">
+                            <h3>CBSE Class X</h3>
+                            <span class="edu-meta">89.8%</span>
+                        </div>
+                        <p class="edu-detail">English 89 &middot; Gujarati 86 &middot; Mathematics 91 &middot; Science 93 &middot; Social Science 90.</p>
+                    </article>
+                    <article class="edu-item edu-item--wide">
+                        <div class="edu-head">
+                            <h3>Gap year &mdash; self-directed engineering programme</h3>
+                            <span class="edu-meta">2026&ndash;27 &middot; Fall 2027 applicant</span>
+                        </div>
+                        <p class="edu-detail">Applying to UofT Mechanical, Waterloo Mechanical / TRON, UBC Engineering, TMU, McMaster, Carleton and York &mdash; while building the projects on this page, not coasting on a break.</p>
+                    </article>
+                </div>
+                <h3 class="certs-title">Certifications</h3>
+                <ul class="chip-list cert-list">
+                    <li>Thermodynamics &middot; University of Michigan</li>
+                    <li>SOLIDWORKS Foundations &middot; Dassault Syst&egrave;mes</li>
+                    <li>Engineering Mechanics &middot; Georgia Tech</li>
+                    <li>Generative AI Mastermind &middot; Outskill</li>
+                    <li>Resident Robotics Program &middot; My Equation</li>
+                </ul>
+            </div>
+        </section>
 
-            <div class="projects-grid">
-                
-                <!-- WSB Alpha System -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[Quant & NLP Pipeline]</span>
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <p class="section-kicker">05 &middot; Contact</p>
+                    <h2>Let&rsquo;s build something.</h2>
+                    <p class="contact-sub">Open to internships and research roles in quantitative finance, AI/ML systems or robotics engineering.</p>
+                    <div class="contact-actions">
+                        <a class="btn btn-primary" href="mailto:pandejesal@gmail.com">pandejesal@gmail.com</a>
+                        <a class="btn btn-outline" href="Jesal_Pande_Resume.pdf" download>R&eacute;sum&eacute; (PDF) &darr;</a>
                     </div>
-                    <h3 class="project-title">WSB Alpha System</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">An end-to-end Python research pipeline isolating financial alpha from Reddit "Due Diligence" posts using FinBERT and Oxford growth normalization.</p>
-                    <ul class="card-list">
-                        <li><strong>Ticker Collision Resolution:</strong> Custom Regex + Financial Blacklist resolves ambiguities.</li>
-                        <li><strong>FinBERT NLP:</strong> Deep learning sentiment probabilities to maintain high signal purity.</li>
-                        <li><strong>Oxford Normalization:</strong> Divides daily ticker mentions by total DD post volume.</li>
-                        <li><strong>T+1 Execution:</strong> Forces trade entry strictly at T+1 market close.</li>
+                    <ul class="contact-links">
+                        <li><a href="https://github.com/pandejesal" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/jesal-pande-312641362/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="tel:+919106515036">+91 9106515036</a></li>
+                        <li><span>Ahmedabad, Gujarat, India</span></li>
                     </ul>
-                    <a href="https://github.com/pandejesal/WSB-Alpha-System" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- Robotic Arm -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[Hardware & Kinematics]</span>
-                    </div>
-                    <h3 class="project-title">Master-Slave Robotic Arm</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">Custom multi-axis hardware synchronization paired with Python machine learning for trajectory replication via Imitation Learning.</p>
-                    <ul class="card-list">
-                        <li><strong>Teleoperation:</strong> High-frequency serial polling captures human joint angle trajectories.</li>
-                        <li><strong>Imitation Network:</strong> Hugging Face LeRobot & PyTorch for pick-and-place imitation policies.</li>
-                        <li><strong>Hardware:</strong> ST3215 Serial Bus Servos & 3D Printed PETG Chassis.</li>
-                    </ul>
-                </div>
-
-                <!-- Resonance Engine -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[Music Archival]</span>
-                    </div>
-                    <h3 class="project-title">Resonance</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">Premium self-hosted music archival system prioritizing speed and audio quality with bit-perfect playback, built with Rust and React.</p>
-                    <a href="https://github.com/pandejesal/resonance" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- Binance CLI -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[API Client]</span>
-                    </div>
-                    <h3 class="project-title">Binance Futures Trading Bot</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">A production-grade command-line trading application for placing orders on Binance Futures Testnet, featuring direct HTTP REST API integration and a full-stack web UI controller.</p>
-                    <a href="https://github.com/pandejesal/Binance-Futures-Trading-Bot" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- SafeSponsor AI -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[AI & TypeScript]</span>
-                    </div>
-                    <h3 class="project-title">SafeSponsor-AI</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">A Brand Safety Influencer Vetting Tool for E-Commerce Brands.</p>
-                    <a href="https://github.com/pandejesal/SafeSponsor-AI" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-                
-                <!-- Project-Rainfall -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[JavaScript]</span>
-                    </div>
-                    <h3 class="project-title">Project-Rainfall</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">An AI-powered intelligent web application that eliminates language barriers and automates FIR data extraction.</p>
-                    <a href="https://github.com/pandejesal/project-rainfall" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- LinkedIn Post CLI -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[CLI & Python]</span>
-                    </div>
-                    <h3 class="project-title">LinkedIn Post CLI</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">A lightweight command-line tool to make text posts to LinkedIn directly from your terminal, featuring an optional AI ghostwriter integration using Google Gemini.</p>
-                    <a href="https://github.com/pandejesal/LinkedIn-Post-CLI" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- j5-harness -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[Multi-Agent & Python]</span>
-                    </div>
-                    <h3 class="project-title">j5-harness</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">Multi-agent command center: delegate coding tasks across free-tier model fleets with verification.</p>
-                    <a href="https://github.com/pandejesal/j5-harness" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- jesal-admissions-timeline -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[Dashboard & HTML/JS]</span>
-                    </div>
-                    <h3 class="project-title">Jesal Admissions Timeline</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">Interactive Fall 2027 Engineering Admissions dashboard with deadlines, DET tracker, budget, checklist, and risk analysis.</p>
-                    <a href="https://github.com/pandejesal/jesal-admissions-timeline" target="_blank" class="project-link">View Repository &rarr;</a>
-                </div>
-
-                <!-- DroneNav-SAR -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <span class="card-tag">[Robotics & RL]</span>
-                    </div>
-                    <h3 class="project-title">DroneNav-SAR</h3>
-                    <p class="project-desc" style="margin-bottom: 0.5rem;">3D indoor search-and-rescue drone navigation: phone photos → 3D mesh → simulator → PPO policy → language commands → edge deployment.</p>
-                    <ul class="card-list">
-                        <li><strong>SAR-only:</strong> navigate_to / hover / drop_payload (aid kits) / return_home — no weapons/surveillance.</li>
-                        <li><strong>Pipeline:</strong> Reconstruction (COLMAP/Gaussian Splatting) → Simulation (Isaac/AirSim/Gazebo) → RL (PPO + curriculum).</li>
-                        <li><strong>Edge:</strong> ONNX → TensorRT (Jetson) / ORT INT8 (RPi CM4), Python 3.11+, CC-BY-4.0.</li>
-                    </ul>
-                    <a href="https://github.com/pandejesal/drone-nav-sar" target="_blank" class="project-link">View Repository &rarr;</a>
                 </div>
             </div>
-        </main>
+        </section>
+    </main>
 
-        
-        <!-- Right Sidebar (Extra Info like Jason's) -->
-        <aside class="right-sidebar">
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Jesal Pande &middot; Ahmedabad &rarr; Canada &middot; <a href="https://github.com/pandejesal/Portfolio" target="_blank" rel="noopener">Source</a></p>
+            <p class="footer-note">Paper-trading projects are research &mdash; not financial advice.</p>
+        </div>
+    </footer>
 
-            <div class="sidebar-widget" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
-                <div style="padding: 1.25rem 1.25rem 0.5rem 1.25rem;">
-                    <h4 class="widget-title" style="margin-bottom: 0.25rem; font-size: 0.75rem; color: var(--subtext0);">Currently Based In 📍</h4>
-                    <p style="font-weight: 500; color: var(--text); font-size: 0.95rem;">Ahmedabad, India</p>
-                </div>
-                <div id="location-map" style="height: 140px; width: 100%; background-color: var(--bg-base); border-top: 1px solid var(--surface0); z-index: 1; margin-top: auto;"></div>
-            </div>
-
-             <div class="sidebar-widget">
-                <h4 class="widget-title">Connect</h4>
-                <div class="connect-links">
-                    <a href="Jesal_Pande_Resume.pdf" download class="action-btn">R&eacute;sum&eacute; (PDF) &darr;</a>
-                    <a href="https://github.com/pandejesal" target="_blank" class="action-btn">GitHub</a>
-                    <a href="https://www.linkedin.com/in/jesal-pande-312641362/" target="_blank" class="action-btn">LinkedIn</a>
-                    <div class="contact-details">
-                        <span class="contact-detail">pandejesal@gmail.com</span>
-                        <span class="contact-detail">+91 9106515036</span>
-                    </div>
-                </div>
-            </div>
-        </aside>
-    </div>
-    
-    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
-        &uarr; Top
-    </button>
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
